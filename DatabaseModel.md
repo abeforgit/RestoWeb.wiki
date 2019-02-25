@@ -1,1 +1,1 @@
-<img src="RestoWeb.svg />
+<img src="./RestoWeb.svg" />
