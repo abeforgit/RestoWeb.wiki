@@ -1,0 +1,3 @@
+- **resto**: Student restaurant, e.g. De Brug, S5, etc
+- **menu**: available dishes for a *single day*
+- **dish**: a variable food item for sale in the resto. e.g.: spaghetti, broccoli soup. Does not include things like apples, candybars, etc.
